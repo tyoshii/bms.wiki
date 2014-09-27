@@ -32,6 +32,7 @@ https://github.com/tyoshii/bms/blob/staging/fuel/app/classes/controller/api/depl
 * select2-3.4.5 https://github.com/ivaynberg/select2/blob/master/LICENSE
 * datepicker-2.0 https://github.com/eternicode/bootstrap-datepicker/blob/master/LICENSE
 * datatable-1.10.0 http://datatables.net/license/mit
+* sidr-1.2.1 https://github.com/artberri/sidr/blob/master/LICENSE-MIT
 
 # Sendmail
 
